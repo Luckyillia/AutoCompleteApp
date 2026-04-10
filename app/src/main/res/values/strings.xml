@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">AutoCompleteTextApp</string>
+    <string-array name="countries_array">
+        <item>Polska</item>
+        <item>Niemcy</item>
+        <item>Czechy</item>
+        <item>Słowacja</item>
+        <item>Francja</item>
+        <item>Hiszpania</item>
+        <item>Włochy</item>
+        <item>Wielka Brytania</item>
+    </string-array>
+
+    <string-array name="imiona_array">
+        <item>Maja</item>
+        <item>Zofia</item>
+        <item>Zuzanna</item>
+        <item>Laura</item>
+        <item>Hanna</item>
+        <item>Julia</item>
+        <item>Oliwia</item>
+        <item>Pola</item>
+        <item>Alicja</item>
+        <item>Maria</item>
+        <item>Nikodem</item>
+        <item>Antoni</item>
+        <item>Jan</item>
+        <item>Aleksander</item>
+        <item>Leon</item>
+        <item>Franciszek</item>
+        <item>Jgnacy</item>
+        <item>Jakub</item>
+        <item>Stanisław</item>
+        <item>Mikołaj</item>
+    </string-array>
+</resources>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              android:layout_width="match_parent"
+              android:layout_height="match_parent"
+              android:orientation="vertical"
+              android:padding="20dp">
+
+    <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Wybierz kraj:"
+            android:textSize="18sp"
+            android:layout_marginBottom="10dp"/>
+
+    <AutoCompleteTextView
+            android:id="@+id/autoCompleteCountry"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Zacznij wpisywać nazwę kraju..."
+            android:completionThreshold="1" />
+    <!-- Podpowiedzi pojawią się po wpisaniu 1 znaku -->
+
+    <Button
+            android:id="@+id/btnConfirm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Zatwierdź"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"/>
+
+
+    <AutoCompleteTextView
+            android:id="@+id/autoCompleteCountry2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Zacznij wpisywać nazwę kraju..."
+            android:completionThreshold="3" />
+    <!-- Podpowiedzi pojawią się po wpisaniu 1 znaku -->
+
+    <Button
+            android:id="@+id/btnConfirm2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Zatwierdź"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"/>
+
+    <AutoCompleteTextView
+            android:id="@+id/autoCompleteImie"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Zacznij wpisywać imie..."
+            android:completionThreshold="1" />
+    <!-- Podpowiedzi pojawią się po wpisaniu 1 znaku -->
+
+    <Button
+            android:id="@+id/btnConfirm3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Zatwierdź"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"/>
+
+    <MultiAutoCompleteTextView
+            android:id="@+id/multiAutoCompleteImie"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Zacznij wpisywać imie..."
+            android:completionThreshold="1" />
+    <!-- Podpowiedzi pojawią się po wpisaniu 1 znaku -->
+
+    <Button
+            android:id="@+id/btnConfirm4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Zatwierdź"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"/>
+
+</LinearLayout>
